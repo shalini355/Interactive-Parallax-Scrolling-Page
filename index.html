@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aetheria is a cyberpunk parallax interface for deep space exploration and futuristic system diagnostics.">
+  <title>Aetheria | Interactive Parallax Interface</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" data-nav>
+    <nav class="navbar" aria-label="Primary navigation">
+      <a class="brand" href="#home" data-scroll>
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Aetheria</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="nav-menu">
+        <a href="#home" data-scroll>Home</a>
+        <a href="#augmentations" data-scroll>Augmentations</a>
+        <a href="#diagnostics" data-scroll>Diagnostics</a>
+        <a href="#contact" data-scroll>Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home" aria-label="Aetheria command interface">
+      <div class="parallax-layer layer-nebula" data-depth="0.12"></div>
+      <div class="parallax-layer layer-stars layer-stars-a" data-depth="0.22"></div>
+      <div class="parallax-layer layer-stars layer-stars-b" data-depth="0.34"></div>
+      <div class="parallax-layer layer-grid" data-depth="0.08"></div>
+      <div class="parallax-layer layer-atmosphere atmosphere-one" data-depth="0.42"></div>
+      <div class="parallax-layer layer-atmosphere atmosphere-two" data-depth="0.28"></div>
+      <div class="parallax-layer orbital orbital-one" data-depth="0.52"></div>
+      <div class="parallax-layer orbital orbital-two" data-depth="0.38"></div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="hero-content parallax-layer" data-depth="0.18">
+          <p class="eyebrow">Aetheria Deep Space Interface</p>
+          <h1>EXPLORE THE UNKNOWN</h1>
+          <p class="hero-copy">
+            Pilot beyond mapped sectors through a neon command layer built for adaptive augmentation,
+            live diagnostics, and high-velocity orbital intelligence.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#augmentations" data-scroll>Initialize Mission</a>
+            <a class="btn btn-ghost" href="#diagnostics" data-scroll>View Diagnostics</a>
+          </div>
+        </div>
+
+        <aside class="mission-panel parallax-layer" data-depth="0.26" aria-label="Mission status">
+          <div class="panel-header">
+            <span class="status-light" aria-hidden="true"></span>
+            <span>AE-09 / Nominal</span>
+          </div>
+          <div class="signal-ring" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <dl class="panel-stats">
+            <div>
+              <dt>Vector</dt>
+              <dd>Lyra-7</dd>
+            </div>
+            <div>
+              <dt>Gate Sync</dt>
+              <dd>87%</dd>
+            </div>
+            <div>
+              <dt>Flux Core</dt>
+              <dd>Stable</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+
+      <a class="scroll-cue" href="#augmentations" data-scroll aria-label="Scroll to augmentations">
+        <span></span>
+      </a>
+    </section>
+
+    <section class="augmentations section" id="augmentations">
+      <div class="section-shell">
+        <div class="section-heading">
+          <p class="eyebrow">System Augmentations</p>
+          <h2>Human interface upgrades for hostile frontiers.</h2>
+          <p>
+            Each module is tuned for zero-delay cognition, orbital combat resilience,
+            and environmental perception beyond native biological thresholds.
+          </p>
+        </div>
+
+        <div class="augmentation-grid">
+          <article class="augmentation-card">
+            <div class="tech-icon icon-neural" aria-hidden="true"></div>
+            <h3>Neural Link</h3>
+            <p>Direct cortex pairing with shipwide navigation, threat parsing, and predictive mission flow.</p>
+            <ul class="spec-list">
+              <li><span>Latency</span><strong>0.8 ms</strong></li>
+              <li><span>Channels</span><strong>2048</strong></li>
+              <li><span>Mode</span><strong>Synaptic</strong></li>
+            </ul>
+          </article>
+
+          <article class="augmentation-card">
+            <div class="tech-icon icon-optics" aria-hidden="true"></div>
+            <h3>Cybernetic Optics</h3>
+            <p>Tri-spectrum vision stack with cosmic radiation filters and long-range anomaly locking.</p>
+            <ul class="spec-list">
+              <li><span>Zoom</span><strong>160x</strong></li>
+              <li><span>Spectrum</span><strong>XR/UV/IR</strong></li>
+              <li><span>Overlay</span><strong>Quantum</strong></li>
+            </ul>
+          </article>
+
+          <article class="augmentation-card">
+            <div class="tech-icon icon-shield" aria-hidden="true"></div>
+            <h3>Kinetic Shielding</h3>
+            <p>Reactive body-field dispersion that converts impact spikes into reusable reserve charge.</p>
+            <ul class="spec-list">
+              <li><span>Absorb</span><strong>94%</strong></li>
+              <li><span>Recharge</span><strong>2.1 s</strong></li>
+              <li><span>Matrix</span><strong>Hexwall</strong></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="diagnostics section" id="diagnostics">
+      <div class="section-shell diagnostics-shell">
+        <div class="section-heading compact">
+          <p class="eyebrow">Live System Diagnostics</p>
+          <h2>Telemetry is streaming from the Aetheria core.</h2>
+        </div>
+
+        <div class="diagnostics-grid">
+          <article class="metric-card">
+            <span class="metric-value" data-target="99.9" data-decimals="1" data-suffix="%">0</span>
+            <h3>Synaptic Latency</h3>
+            <p>Neural response mesh aligned with command intent.</p>
+          </article>
+
+          <article class="metric-card">
+            <span class="metric-value" data-target="1024" data-decimals="0" data-suffix=" TB/s">0</span>
+            <h3>Transfer Speed</h3>
+            <p>Encrypted uplink to orbital relays and probe clusters.</p>
+          </article>
+
+          <article class="metric-card">
+            <span class="metric-value" data-target="100" data-decimals="0" data-suffix="%">0</span>
+            <h3>Shield Integrity</h3>
+            <p>Kinetic field harmonics remain fully synchronized.</p>
+          </article>
+
+          <article class="metric-card">
+            <span class="metric-value" data-target="72" data-decimals="0" data-suffix=" AU">0</span>
+            <h3>Scan Radius</h3>
+            <p>Forward anomaly sweep active across the dark sector.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="section-shell contact-shell">
+        <div class="section-heading">
+          <p class="eyebrow">Contact Command</p>
+          <h2>Open a secure channel to the Aetheria bridge.</h2>
+          <p>
+            Mission routing, augmentation calibration, and diagnostics review are standing by
+            through the deep-space relay.
+          </p>
+        </div>
+
+        <div class="contact-console">
+          <a class="transmission-link" href="mailto:mission@aetheria.space">mission@aetheria.space</a>
+          <span>Transmission Window: 00:00 - 23:59 UTC</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Aetheria Systems. Interactive parallax interface built with HTML5, CSS3, and vanilla JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
